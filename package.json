@@ -1,0 +1,29 @@
+{
+  "name": "inventory-management-system",
+  "version": "1.0.0",
+  "description": "Full-stack Inventory Management System with Google Sheets integration",
+  "private": true,
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w server && npm run build -w client",
+    "start": "npm start -w server",
+    "test": "npm test -w server && npm test -w client",
+    "setup": "npm install && npm run setup:env"
+  },
+  "keywords": [
+    "inventory",
+    "management",
+    "google-sheets",
+    "react",
+    "express"
+  ],
+  "author": "Daybreak Enterprise",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}

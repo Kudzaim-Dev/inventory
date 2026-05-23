@@ -1,0 +1,12 @@
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Access-Control-Allow-Origin: http://localhost:3000
+Vary: Origin
+Access-Control-Allow-Credentials: true
+Content-Type: application/json; charset=utf-8
+Content-Length: 75
+ETag: W/"4b-/GPed3FjSDdwfuxJ5cXKwfxgIh8"
+Date: Sat, 23 May 2026 18:46:26 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
